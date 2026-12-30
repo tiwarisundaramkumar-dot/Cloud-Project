@@ -120,15 +120,15 @@ npm run build
 
 ## 12. Live Demo URL
 
-https://cloudwise-blond.vercel.app
+https://cloud-project-sepia.vercel.app/
 
 ## 13. Backend `/health` URL
 
-https://cloudwise-blond.vercel.app/health
+https://cloud-project-sepia.vercel.app/health
 
 ## 14. GitHub Repository URL
 
-https://github.com/suryanshrajpoot1818/cloudwise
+https://github.com/tiwarisundaramkumar-dot/Cloud-Project/
 
 ## 15. AI Tools Used & Purpose
 
